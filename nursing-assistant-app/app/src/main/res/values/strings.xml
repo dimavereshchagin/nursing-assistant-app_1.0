@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Мамино Помощник</string>
+    <string name="left_breast">Левая грудь</string>
+    <string name="right_breast">Правая грудь</string>
+    <string name="sleep">Сон</string>
+    <string name="stop">Остановить</string>
+    <string name="onboarding_title">Здравствуй, мамочка</string>
+    <string name="onboarding_desc">Я помогу тебе следить за кормлениями и сном малыша. Держись — ты справляешься!</string>
+    <string name="skip">Пропустить</string>
+    <string name="start">Начать</string>
+    <string name="sleep_timer">Сон: %1$s</string>
+    <string name="feed_timer">Кормление: %1$s</string>
+    <string name="notification_title">Пора кормить!</string>
+    <string name="notification_sleep">Пора спать?</string>
+    <string name="settings">Настройки</string>
+    <string name="stats">Статистика</string>
+    <string name="child">Ребёнок</string>
+</resources>

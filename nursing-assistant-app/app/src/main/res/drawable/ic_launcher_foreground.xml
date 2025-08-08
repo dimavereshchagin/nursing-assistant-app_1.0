@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Капля молока (повторяем) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20C40,20,30,30,30,44c0,10,5,18,12,24c7,6,13,10,13,10s6-4,13-10c7-6,12-14,12-24C70,30,60,20,54,20z" />
+        
+    <!-- Блик -->
+    <path
+        android:fillColor="#FFEFEF"
+        android:pathData="M58,30c0,0,2,2,2,6c0,4-2,6-2,6s2-2,2-6c0-4-2-6-2-6z" />
+</vector>

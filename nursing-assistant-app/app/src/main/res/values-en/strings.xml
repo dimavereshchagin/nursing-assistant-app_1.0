@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Nursing Assistant</string>
+    <string name="left_breast">Left Breast</string>
+    <string name="right_breast">Right Breast</string>
+    <string name="sleep">Sleep</string>
+    <string name="stop">Stop</string>
+    <string name="onboarding_title">Hello, Mama</string>
+    <string name="onboarding_desc">I’ll help you track feedings and baby’s sleep. You’re doing great!</string>
+    <string name="skip">Skip</string>
+    <string name="start">Start</string>
+    <string name="sleep_timer">Sleep: %1$s</string>
+    <string name="feed_timer">Feeding: %1$s</string>
+    <string name="notification_title">Time to feed!</string>
+    <string name="notification_sleep">Time to sleep?</string>
+    <string name="settings">Settings</string>
+    <string name="stats">Statistics</string>
+    <string name="child">Child</string>
+</resources>
